@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maracanã – Exemplo de <article></title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; margin: 0; background: #0f172a; color: #e5e7eb; }
+    .wrap { max-width: 800px; margin: 40px auto; padding: 0 16px; }
+    article { background: #111827; border: 1px solid #1f2937; border-radius: 16px; padding: 24px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+    header h1 { margin: 0 0 8px; font-size: 2rem; line-height: 1.2; }
+    header p.meta { margin: 0; opacity: .8; font-size: .95rem; }
+    figure { margin: 20px 0; }
+    figure img { width: 100%; height: auto; border-radius: 12px; }
+    figcaption { font-size: .9rem; opacity: .8; margin-top: 6px; }
+    ul { line-height: 1.8; }
+    a { color: #93c5fd; }
+    footer { margin-top: 16px; opacity: .9; font-size: .95rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <!-- Exemplo de tag semântica para "falar sobre o Maracanã" -->
+    <article aria-labelledby="titulo-maracana">
+      <header>
+        <h1 id="titulo-maracana">Estádio do Maracanã</h1>
+        <p class="meta">Rio de Janeiro • Inaugurado em 1950 • Futebol, shows e grandes eventos</p>
+      </header>
+
+      <p>
+        O <strong>Maracanã</strong>, oficialmente Estádio Jornalista Mário Filho, é um dos templos do futebol mundial. 
+        Além de partidas históricas de clubes e da Seleção Brasileira, já recebeu finais de Copa do Mundo, 
+        Jogos Olímpicos e apresentações musicais de artistas internacionais.
+      </p>
+
+      <figure>
+        <img src="./Maracana.jpg" alt="Visão panorâmica interna do Estádio do Maracanã, no Rio de Janeiro" />
+        <figcaption>Arquibancadas e gramado do Maracanã em vista panorâmica.</figcaption>
+      </figure>
+
+      <h2>Curiosidades</h2>
+      <ul>
+        <li>Capacidade atual aproximada: 78 mil espectadores.</li>
+        <li>Palco da final da Copa do Mundo de 1950 e de 2014.</li>
+        <li>Sede da cerimônia de abertura e encerramento dos Jogos Rio 2016.</li>
+        <li>Popularmente apelidado de “Maraca”.</li>
+      </ul>
+
+      <p>
+        Para informações de visitas guiadas, programação e ingressos, consulte o site oficial/administrador ou canais do governo do estado.
+      </p>
+
+      <footer>
+        <small>Este é um exemplo didático usando a tag semântica <code>&lt;article&gt;</code> para estruturar conteúdo sobre o Maracanã.</small>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
